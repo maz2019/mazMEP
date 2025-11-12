@@ -1,0 +1,36 @@
+# Node dependencies
+client/node_modules/
+server/node_modules/
+
+# Build outputs
+client/dist/
+server/dist/
+client/.next/
+server/.output/
+server/build/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+client/.env
+server/.env
+.env
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Vite / React cache
+client/.vite/
+client/.cache/
+
+# VSCode settings
+.vscode/
+.DS_Store
+
+# Temporary files
+tmp/
+temp/
